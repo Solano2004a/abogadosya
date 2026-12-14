@@ -1,6 +1,6 @@
-# AbogadosYA — Primer Incremento Funcional (Módulo de Autenticación)
+# AbogadosYA — Primer Incremento Funcional
 
-Primer incremento funcional de **AbogadosYA** para el Primer Parcial de Práctica Interna (UPB). Implementa el módulo de autenticación y gestión de perfil: inicio de sesión con contraseñas cifradas (PBKDF2-SHA256 con _salt_), sesiones persistidas mediante tokens _Bearer_ en SQLite, edición de nombre de usuario, cambio de contraseña con validación de complejidad y cierre de sesión con invalidación real del token.
+Primer incremento funcional de **AbogadosYA** Implementa el módulo de autenticación y gestión de perfil: inicio de sesión con contraseñas cifradas (PBKDF2-SHA256 con _salt_), sesiones persistidas mediante tokens _Bearer_ en SQLite, edición de nombre de usuario, cambio de contraseña con validación de complejidad y cierre de sesión con invalidación real del token. A su vez de un sistema simulado P2P para retención de fondos ESCROW.
 
 ## Requisitos previos
 
